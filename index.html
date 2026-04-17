@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio</title>
+  <meta name="description" content="Portfólio profissional — desenvolvimento web, interfaces e experiências digitais.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Portfólio">
+  <meta property="og:description" content="Portfólio profissional — desenvolvimento web, interfaces e experiências digitais.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Three.js importmap -->
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+
+  <link rel="stylesheet" href="style.css?v=1.0">
+</head>
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket">&lt;</span>dev<span class="logo-bracket">/&gt;</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#contato" class="btn-header">Contrate-me</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="navMenu" aria-label="Menu mobile">
+    <button class="nav-close" id="navClose" aria-label="Fechar menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="#sobre" class="nav-link">Sobre</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projetos" class="nav-link">Projetos</a>
+    <a href="#contato" class="nav-link">Contato</a>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div id="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Olá, eu sou</p>
+      <h1 class="hero-name">Seu Nome</h1>
+      <div class="hero-role">
+        <span class="role-prefix">&gt;_</span>
+        <span id="typed-text"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">Crio experiências digitais com código limpo, design afiado e um pouco de magia 3D.</p>
+      <div class="hero-btns">
+        <a href="#projetos" class="btn-primary">Ver projetos</a>
+        <a href="#contato" class="btn-ghost">Falar comigo</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-img-wrap" data-reveal="left">
+          <div class="sobre-img-box">
+            <div class="sobre-img-placeholder">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="sobre-tag tag-1"><i class="fa-solid fa-code"></i> Dev</div>
+            <div class="sobre-tag tag-2"><i class="fa-solid fa-star"></i> +X projetos</div>
+          </div>
+        </div>
+        <div class="sobre-text" data-reveal="right">
+          <span class="section-tag">Sobre mim</span>
+          <h2>Transformo ideias em <span class="neon">experiências digitais</span></h2>
+          <p>Sou desenvolvedor apaixonado por tecnologia, design e pela interseção entre os dois. Tenho experiência em construir aplicações web modernas, responsivas e com foco na experiência do usuário.</p>
+          <p>Quando não estou codando, estou explorando novas ferramentas, estudando 3D com Three.js ou contribuindo para projetos open source.</p>
+          <div class="sobre-stats">
+            <div class="stat-box">
+              <span class="stat-n" data-count="10">10+</span>
+              <span class="stat-l">Projetos</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n" data-count="3">3+</span>
+              <span class="stat-l">Anos de exp.</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n" data-count="100" data-suffix="%">100%</span>
+              <span class="stat-l">Dedicação</span>
+            </div>
+          </div>
+          <a href="#" class="btn-primary" download>
+            <i class="fa-solid fa-download"></i> Baixar CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Tecnologias</span>
+        <h2>Minha stack</h2>
+        <p>Ferramentas e linguagens que uso no dia a dia para construir soluções completas.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-html5"></i>
+          <span>HTML5</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-css3-alt"></i>
+          <span>CSS3</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-js"></i>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-react"></i>
+          <span>React</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-node-js"></i>
+          <span>Node.js</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-python"></i>
+          <span>Python</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-brands fa-git-alt"></i>
+          <span>Git</span>
+        </div>
+        <div class="skill-card" data-reveal>
+          <i class="fa-solid fa-cube"></i>
+          <span>Three.js</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Portfólio</span>
+        <h2>Projetos em destaque</h2>
+        <p>Uma seleção dos trabalhos que melhor representam minha trajetória e habilidades.</p>
+      </div>
+      <div class="projetos-grid">
+        <div class="projeto-card" data-reveal>
+          <div class="projeto-img">
+            <div class="projeto-img-placeholder"><i class="fa-solid fa-globe"></i></div>
+            <div class="projeto-overlay">
+              <a href="#" class="projeto-link" target="_blank" rel="noopener" aria-label="Ver demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="#" class="projeto-link" target="_blank" rel="noopener" aria-label="Ver código"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="projeto-info">
+            <h3>Projeto 01</h3>
+            <p>Descrição do projeto. Explique o problema resolvido e as principais features desenvolvidas.</p>
+            <div class="projeto-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+        <div class="projeto-card featured" data-reveal>
+          <div class="projeto-img">
+            <div class="projeto-img-placeholder"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div class="projeto-overlay">
+              <a href="#" class="projeto-link" target="_blank" rel="noopener" aria-label="Ver demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="#" class="projeto-link" target="_blank" rel="noopener" aria-label="Ver código"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="projeto-info">
+            <h3>Projeto 02 <span class="badge-destaque">Destaque</span></h3>
+            <p>Descrição do projeto principal. Destaque o impacto, as tecnologias utilizadas e os resultados alcançados.</p>
+            <div class="projeto-tags">
+              <span>Three.js</span><span>WebGL</span><span>GSAP</span>
+            </div>
+          </div>
+        </div>
+        <div class="projeto-card" data-reveal>
+          <div class="projeto-img">
+            <div class="projeto-img-placeholder"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="projeto-overlay">
+              <a href="#" class="projeto-link" target="_blank" rel="noopener" aria-label="Ver demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="#" class="projeto-link" target="_blank" rel="noopener" aria-label="Ver código"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="projeto-info">
+            <h3>Projeto 03</h3>
+            <p>Descrição do projeto. Explique o problema resolvido e as principais features desenvolvidas.</p>
+            <div class="projeto-tags">
+              <span>Python</span><span>API REST</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="projetos-cta">
+        <a href="#" class="btn-ghost" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i> Ver todos no GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Contato</span>
+        <h2>Vamos trabalhar juntos?</h2>
+        <p>Estou disponível para projetos freelance, oportunidades CLT ou só uma boa conversa sobre tech.</p>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-links" data-reveal="left">
+          <a href="mailto:seuemail@email.com" class="contato-item">
+            <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>E-mail</strong>
+              <span>seuemail@email.com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/5500000000000" class="contato-item" target="_blank" rel="noopener">
+            <div class="ci-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>(00) 00000-0000</span>
+            </div>
+          </a>
+          <a href="#" class="contato-item" target="_blank" rel="noopener">
+            <div class="ci-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>/in/seuperfil</span>
+            </div>
+          </a>
+          <a href="#" class="contato-item" target="_blank" rel="noopener">
+            <div class="ci-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <strong>GitHub</strong>
+              <span>github.com/seuperfil</span>
+            </div>
+          </a>
+        </div>
+        <div class="contato-form-wrap" data-reveal="right">
+          <form id="contatoForm" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="assunto">Assunto</label>
+              <input type="text" id="assunto" name="assunto" placeholder="Projeto, parceria, oportunidade...">
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte mais sobre o que você precisa..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full">
+              <i class="fa-solid fa-paper-plane"></i> Enviar mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="logo">
+          <span class="logo-bracket">&lt;</span>dev<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Feito com <i class="fa-solid fa-heart" style="color:var(--neon)"></i> e muito café.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 · Todos os direitos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/5500000000000" class="wpp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Rodapé MonteSite -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script type="module" src="scene.js?v=1.0"></script>
+  <script src="script.js?v=1.0"></script>
+</body>
+</html>
