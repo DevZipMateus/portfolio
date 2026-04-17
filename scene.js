@@ -1,3 +1,5 @@
+import * as THREE from 'three';
+
 const container = document.getElementById('hero-bg');
 if (!container) throw new Error('hero-bg não encontrado');
 
